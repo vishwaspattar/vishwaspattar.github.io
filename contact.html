@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta
       name="description"
-      content="Connect with Vishwas Pattar, Zoho developer, on GitHub."
+      content="Contact Vishwas Pattar and connect on GitHub, Instagram, and LinkedIn."
     >
     <meta name="theme-color" content="#f5f7f4">
     <title>Contact — Vishwas Pattar</title>
@@ -33,7 +33,31 @@
             <p class="eyebrow">Get in touch</p>
             <h1>Let’s connect.</h1>
             <p class="lead">
-              Have a question or want to follow what I’m building? Find me on GitHub.
+              Have a question or want to follow what I’m building? Send me a message or connect on social media.
+            </p>
+            <form
+              class="contact-form"
+              action="mailto:vishwasmpattar1@gmail.com?subject=Portfolio%20contact"
+              method="post"
+              enctype="text/plain"
+            >
+              <div class="form-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="Name" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Your email</label>
+                <input id="contact-email" name="Email" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="Message" rows="5" required></textarea>
+              </div>
+              <button class="button button-primary" type="submit">Open email app <span aria-hidden="true">↗</span></button>
+            </form>
+            <p class="contact-note">
+              Your email app will open so you can review and send the message. If it doesn’t open,
+              email me at <a href="mailto:vishwasmpattar1@gmail.com">vishwasmpattar1@gmail.com</a>.
             </p>
           </div>
           <aside class="contact-card">
@@ -49,9 +73,17 @@
 
       <footer class="site-footer">
         <p>© 2026 Vishwas Pattar</p>
-        <a class="footer-link" href="https://github.com/vishwaspattar" target="_blank" rel="noopener noreferrer">
-          GitHub <span aria-hidden="true">↗</span>
-        </a>
+        <nav class="footer-socials" aria-label="Social profiles">
+          <a class="footer-link" href="https://github.com/vishwaspattar" target="_blank" rel="noopener noreferrer">
+            GitHub <span aria-hidden="true">↗</span>
+          </a>
+          <a class="footer-link" href="https://www.instagram.com/_.vishwashere/" target="_blank" rel="noopener noreferrer">
+            Instagram <span aria-hidden="true">↗</span>
+          </a>
+          <a class="footer-link" href="https://www.linkedin.com/in/vishwaspattar052/" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span aria-hidden="true">↗</span>
+          </a>
+        </nav>
       </footer>
     </div>
   </body>
